@@ -1,4 +1,4 @@
-Cô dâu bối rối trong phương pháp lựa sắm màu son hợp sở hữu làn da, trang phục của mình? Hãy cùng [Chụp ảnh cưới ở Hà Nội](http://ovywedding.com/) khám phá 4 màu son dẫn đầu xu thế trang điểm mùa cưới 2016 nhé!
+Cô dâu bối rối trong phương pháp lựa sắm màu son hợp sở hữu làn da, trang phục của mình? Hãy cùng [**Chụp ảnh cưới ở Hà Nội**](http://ovywedding.com/) khám phá 4 màu son dẫn đầu xu thế trang điểm mùa cưới 2016 nhé!
 
 1.Màu đỏ
 
